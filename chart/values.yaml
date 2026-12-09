@@ -204,7 +204,7 @@ frontproxy:
   replicaCount: 2
   image:
     repository: haproxy
-    tag: "3.4"
+    tag: "3.5"
     pullPolicy: IfNotPresent
   service:
     type: ClusterIP
