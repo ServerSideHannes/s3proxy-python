@@ -20,39 +20,39 @@ keywords = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.141.1",
-    "uvicorn[standard]>=0.52.4",
+    "fastapi>=0.168.3",
+    "uvicorn[standard]>=0.58.0",
     "aioboto3>=15.5.0",
     "boto3>=1.40.0",
     "botocore>=1.40.0",
-    "cryptography>=50.0.1",
-    "pydantic>=2.13.5",
-    "pydantic-settings>=2.15.0",
+    "cryptography>=51.0.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
     "structlog>=26.1.0",
-    "httpx[http2]>=0.28.1",
-    "python-multipart>=0.0.32",
+    "httpx[http2]>=0.29.0",
+    "python-multipart>=0.0.37",
     # Performance optimizations
-    "uvloop>=0.22.0; sys_platform != 'win32'",
-    "orjson>=3.12.0",
+    "uvloop>=0.24.0; sys_platform != 'win32'",
+    "orjson>=3.13.0",
     # Redis for distributed state
-    "redis[hiredis]>=8.1.0",
+    "redis[hiredis]>=8.2.1",
     # Memory monitoring
     "psutil>=7.2.0",
     # Prometheus metrics
-    "prometheus-client>=0.26.0",
+    "prometheus-client>=0.27.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=9.1.1",
-    "pytest-asyncio>=1.4.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "pytest-xdist>=3.8.0",
-    "moto[s3]>=5.2.3",
-    "ruff>=0.16.5",
-    "mypy>=2.3.1",
-    "boto3-stubs[s3]>=1.43.83",
-    "fakeredis>=2.37.1",
+    "pytest-xdist>=3.9.0",
+    "moto[s3]>=5.2.7",
+    "ruff>=0.17.8",
+    "mypy>=2.5.0",
+    "boto3-stubs[s3]>=1.45.5",
+    "fakeredis>=2.41.0",
     "requests>=2.34.2",
 ]
 
